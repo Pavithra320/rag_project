@@ -5,3 +5,7 @@ faiss-cpu
 pypdf
 tiktoken
 uvicorn
+dotenv
+langchain_community
+sentence-transformers
+langchain_ollama
